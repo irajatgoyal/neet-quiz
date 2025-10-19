@@ -1,24 +1,18 @@
 import React from 'react';
-import logo from './logo.svg';
+import { QuizProvider } from './context/QuizContext';
+import { QuizContainer } from './components/QuizContainer';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{
+      minHeight: '100vh',
+      background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+      padding: '32px 16px'
+    }}>
+      <QuizProvider>
+        <QuizContainer />
+      </QuizProvider>
     </div>
   );
 }
